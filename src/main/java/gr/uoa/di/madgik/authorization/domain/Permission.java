@@ -93,12 +93,12 @@ public class Permission {
         return Objects.hash(subject, action, object, subjectGroup);
     }
 
+    /** Omits the subject, which identifies a person, so a logged permission carries no personal data. */
     @Override
     public String toString() {
         return "Permission{" +
                 "id=" + id +
                 ", subjectGroup='" + subjectGroup + '\'' +
-                ", subject='" + subject + '\'' +
                 ", action='" + action + '\'' +
                 ", object='" + object + '\'' +
                 '}';
