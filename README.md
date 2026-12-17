@@ -21,7 +21,7 @@ individual objects. The host application decides what subjects, actions and obje
 <dependency>
     <groupId>gr.uoa.di.madgik</groupId>
     <artifactId>authorization</artifactId>
-    <version>2.0.0</version>
+    <version>2.1.0</version>
 </dependency>
 ```
 

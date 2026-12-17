@@ -17,8 +17,6 @@ an Apache 2.0 header by convention.
 ./mvnw install             # install the SNAPSHOT for local host applications
 ```
 
-Verified: `./mvnw verify` passes (53 tests).
-
 ## Trying changes in a host application
 
 1. `./mvnw install`.
